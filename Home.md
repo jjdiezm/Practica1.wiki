@@ -1,4 +1,4 @@
-# Practica1: Webscraping
+# Pràctica1: Webscraping
 
 ## Webscraping - Lliga de Futbol 1ª Divisió - Temporada 2018-2019
 
