@@ -7,9 +7,11 @@ Exemples:
 ```Python
 file_stats = "estadistiques_jugadors.csv"
 print_csv(file_stats)
+```  
+
+Torna:  
+
 ```
-Torna:
-`
                  jug_id              nom  ... ranking_gols_ok promig_gols_ok
 0    01_0101_2018_19054            Messi  ...             170           0,74
 1    01_0101_2018_39336           Suárez  ...             123           0,86
@@ -74,14 +76,15 @@ Torna:
 99   01_0101_2018_50401       N. Kalinic  ...             399           0,25
 
 [100 rows x 23 columns]
-`
+```
 
 ```Python
 file_players = "jugadors.csv"
 print_filtered_csv(file_players, 'Equip')
+```  
+
+Torna (Mostra d'un sol equip):  
 ```
-Torna (Mostra d'un sol equip):
-`
 Equip: Villarreal
      Unnamed: 0      idDB                Nom          Funcio Dorsal
 569         569       NaN     Javier Calleja      Entrenador      0
@@ -113,4 +116,4 @@ Equip: Villarreal
 595         595  111274.0       Carlos Bacca       Delantero      9
 596         596  193454.0   Karl Toko Ekambi       Delantero     17
 597         597  240071.0               Raba       Delantero     22
-`
+```
