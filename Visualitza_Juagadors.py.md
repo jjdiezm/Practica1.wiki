@@ -1,11 +1,12 @@
 Fitxer amb dues funcions per a obtenir les imatges dels jugadors. Llegeix el fitxer 'Fotos.pickle' que conté, en format binari, les imatges de cada jugador.
 
 * **team_photos(team_list)** Espera una llista d'equips i carrega les imatges dels jugadors a un plot d'una en una. Exemple:
-`full_team_list = ['Alavés', 'Athletic', 'Atlético', 'Barça', 'Betis', 'Celta', 'Eibar', 'Espanyol',
+```Python
+full_team_list = ['Alavés', 'Athletic', 'Atlético', 'Barça', 'Betis', 'Celta', 'Eibar', 'Espanyol',
                   'Getafe', 'Girona', 'Huesca', 'Leganés', 'Levante', 'Rayo', 'Real Madrid', 'Real Sociedad',
                   'Sevilla FC', 'Valencia', 'Valladolid', 'Villarreal']
 team_photos(full_team_list[18:])
-`
+```
  
 ![Exemple de imatge de jugador](https://raw.githubusercontent.com/jjdiezm/Practica1/master/img_informe/jugador.jpg)  
 
