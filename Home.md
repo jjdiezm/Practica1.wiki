@@ -16,6 +16,6 @@ Fitxers font en python https://github.com/jjdiezm/Practica1
 
 ## Utilitats complementàries:
 
-* [https://github.com/jjdiezm/Practica1/wiki/Visualitza_Jugadors.py](Visualitza_Jugadors.py)
+* [Visualitza_Jugadors.py](https://github.com/jjdiezm/Practica1/wiki/Visualitza_Jugadors.py)
 * Llegir_CSV.py
  
