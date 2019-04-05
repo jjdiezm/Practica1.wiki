@@ -5,7 +5,7 @@ Fitxer amb dues funcions per a obtenir les imatges dels jugadors. Llegeix el fit
 full_team_list = ['Alavés', 'Athletic', 'Atlético', 'Barça', 'Betis', 'Celta', 'Eibar', 'Espanyol',
                   'Getafe', 'Girona', 'Huesca', 'Leganés', 'Levante', 'Rayo', 'Real Madrid', 'Real Sociedad',
                   'Sevilla FC', 'Valencia', 'Valladolid', 'Villarreal']
-team_photos(full_team_list[18:])
+team_photos(full_team_list[17:])
 ```
  
 ![Exemple de imatge de jugador](https://raw.githubusercontent.com/jjdiezm/Practica1/master/img_informe/jugador.jpg)  
