@@ -1,6 +1,6 @@
-# Pràctica1: Webscraping
-
-## Webscraping - Lliga de Futbol 1ª Divisió - Temporada 2018-2019
+# FutStd 2018-2019  
+## “Dades i estadístiques dels equips de futbol de 1ª divisió”   
+Webscraping - Lliga de Futbol 1ª Divisió - Temporada 2018-2019
 
 ***
 Quim de Dalmases Juanet / Juanjo Díez Moya
