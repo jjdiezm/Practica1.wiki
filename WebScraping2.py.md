@@ -1,4 +1,5 @@
 #WebScraping2.py
+
 Obté les dades de les estadístiques dels 100 millors jugadors de la lliga i ho emmagatzema a:.
 * Estadístiques_jugadors.csv
 
