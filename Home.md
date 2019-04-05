@@ -1,6 +1,11 @@
-# Practica1
+# Practica1: Webscraping
 
-## Webscraping - Liga de Fútbol.
+## Webscraping - Lliga de Futbol 1ª Divisió - Temporada 2018-2019
+
+***
+Quim de Dalmases Juanet / Juanjo Díez Moya
+***
+![Nou Camp](https://raw.githubusercontent.com/QuimDJ/Practica1/master/base_portada/w3scraping.gif)
 
 ## Propòsit general
 
