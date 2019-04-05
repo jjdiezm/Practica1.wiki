@@ -19,4 +19,3 @@ Fitxers font en python https://github.com/jjdiezm/Practica1
 * Visualitza_Jugadors.py
 * Llegir_CSV.py
  
-![Football banner](https://raw.githubusercontent.com/jjdiezm/Practica1/master/base_portada/footer.jpg)
