@@ -1,15 +1,14 @@
 #WebScraping2.py
-<p>
-Obté les dades de les estadístiques dels 100 millors jugadors de la lliga.
-<ol>
+Obté les dades de les estadístiques dels 100 millors jugadors de la lliga i ho emmagatzema a:.
+* Estadístiques_jugadors.csv
 
-  <li> Estadístiques_jugadors.csv </li>
-
-<p>
 Els atributs inclosos en les estadístiques son:
 
-                              'jug_id':  id assignat en la base de dades.                 Ex: '01_0101_2018_19054'
-                                 'nom':  nom i cognoms del jugador.                       Ex: 'Messi'       
+| **Camp** | **Nom** | **Exemple** 
+-----------------------------------
+| _jug_id_ | id assignat en la base de dades | 01_0101_2018_19054
+| _nom_ | nom i cognoms del jugador | Messi
+
                             'nomEquip':  nom de l'equip on juga.                          Ex: 'Barcelona'
                              'posicio':  posició en el camp.                              Ex: 'Delantero'
                                 'gols':  nº de gols marcats.                              Ex: 31
