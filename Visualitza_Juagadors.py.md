@@ -13,8 +13,9 @@ team_photos(full_team_list[17:])
 
 * **team_facebook(team_list, cols=5)** Espera una llista d'equips i carrega les imatges montant una visualització tipus anuari de cada equip:
 ```Python
-full_team_list = ['Alavés', 'Athletic', 'Atlético', 'Barça', 'Betis', 'Celta', 'Eibar', 'Espanyol',
-                  'Getafe', 'Girona', 'Huesca', 'Leganés', 'Levante', 'Rayo', 'Real Madrid', 'Real Sociedad',
+full_team_list = ['Alavés', 'Athletic', 'Atlético', 'Barça', 'Betis', 'Celta', 
+                  'Eibar', 'Espanyol', 'Getafe', 'Girona', 'Huesca', 'Leganés', 
+                  'Levante', 'Rayo', 'Real Madrid', 'Real Sociedad',
                   'Sevilla FC', 'Valencia', 'Valladolid', 'Villarreal']
 team_facebook(full_team_list[i] for i in [2, 3, 8, 14, 16, 17])
 ```
