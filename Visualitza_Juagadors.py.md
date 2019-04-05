@@ -15,6 +15,6 @@ team_photos(full_team_list[18:])
 full_team_list = ['Alavés', 'Athletic', 'Atlético', 'Barça', 'Betis', 'Celta', 'Eibar', 'Espanyol',
                   'Getafe', 'Girona', 'Huesca', 'Leganés', 'Levante', 'Rayo', 'Real Madrid', 'Real Sociedad',
                   'Sevilla FC', 'Valencia', 'Valladolid', 'Villarreal']
-team_facebook(full_team_list[i] for i in [2, 3, 14, 16, 17])
+team_facebook(full_team_list[i] for i in [2, 3, 8, 14, 16, 17])
 ```
 ![Exemple de visualització tipus anuari](https://raw.githubusercontent.com/jjdiezm/Practica1/master/img_informe/equip_facebook.jpg)
