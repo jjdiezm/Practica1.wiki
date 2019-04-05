@@ -11,7 +11,7 @@ Fitxers font en python https://github.com/jjdiezm/Practica1
 
 ## Fitxers principals:
 
-* WebScraping1.py
+* [WebScraping1.py](https://github.com/jjdiezm/Practica1/wiki/WebScraping1.py)
 * WebScraping2.py
 
 ## Utilitats complementàries:
