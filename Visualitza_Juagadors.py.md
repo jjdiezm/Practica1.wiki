@@ -2,8 +2,9 @@ Fitxer amb dues funcions per a obtenir les imatges dels jugadors. Llegeix el fit
 
 * **team_photos(team_list)** Espera una llista d'equips i carrega les imatges dels jugadors a un plot d'una en una. Exemple:
 ```Python
-full_team_list = ['Alavés', 'Athletic', 'Atlético', 'Barça', 'Betis', 'Celta', 'Eibar', 'Espanyol',
-                  'Getafe', 'Girona', 'Huesca', 'Leganés', 'Levante', 'Rayo', 'Real Madrid', 'Real Sociedad',
+full_team_list = ['Alavés', 'Athletic', 'Atlético', 'Barça', 'Betis', 'Celta', 
+                  'Eibar', 'Espanyol', 'Getafe', 'Girona', 'Huesca', 'Leganés', 
+                  'Levante', 'Rayo', 'Real Madrid', 'Real Sociedad',
                   'Sevilla FC', 'Valencia', 'Valladolid', 'Villarreal']
 team_photos(full_team_list[17:])
 ```
