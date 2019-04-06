@@ -1,7 +1,8 @@
 # FutStd 2018-2019  
 ## “Dades i estadístiques dels equips de futbol de 1ª divisió”   
 Webscraping - Lliga de Futbol 1ª Divisió - Temporada 2018-2019  
-Publicat sota llicència: [![License CC-BY-NC-ND](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc-nd.eu.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)
+Publicat sota llicència:  
+[![License CC-BY-NC-ND](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc-nd.eu.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)
 ***
 Quim de Dalmases Juanet / Juanjo Díez Moya
 ***
