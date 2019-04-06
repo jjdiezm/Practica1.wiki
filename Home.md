@@ -4,7 +4,7 @@ Webscraping - Lliga de Futbol 1ª Divisió - Temporada 2018-2019
 Publicat sota llicència [CC BY-NC-ND 4.0 License](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)  
 [![License CC-BY-NC-ND](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc-nd.eu.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)
 ***
-Quim de Dalmases Juanet / Juanjo Díez Moya
+Autors: Quim de Dalmases Juanet / Juanjo Díez Moya
 ***
 ![Nou Camp](https://raw.githubusercontent.com/jjdiezm/Practica1/master/base_portada/w3scraping.gif)
 
