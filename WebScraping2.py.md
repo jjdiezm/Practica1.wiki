@@ -3,7 +3,7 @@ Obté les dades de les estadístiques dels 100 millors jugadors de la lliga i ho
 
 Els atributs inclosos en les estadístiques son:
 
-| **Camp** | **Nom** | **Exemple** |
+| **Camp** | **Descripció** | **Exemple** |
 |----------|---------|-------------|
 | _jug_id_ | id assignat en la base de dades | 01_0101_2018_19054 |
 | _nom_ | nom i cognoms del jugador | Messi |
